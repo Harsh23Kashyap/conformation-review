@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "candidate_count": 192,
+  "comparison_count": 24,
+  "primary_cohorts": 6,
+  "independent_distance": "Horn quaternion largest eigenvalue, no selector imports",
+  "max_metric_difference": 5.329070518200751e-15,
+  "primary_recomputed": -0.11804521020251531,
+  "limits": "Checks saved physicality flags as inputs; not an independent physicality implementation or biological validation."
+}

@@ -1,0 +1,9 @@
+{
+  "state": "complete",
+  "scientific_study": false,
+  "started": 1797406745.008291,
+  "device": "mps",
+  "finite_coordinate_files": 3,
+  "inference_seconds": 169.66148114204407,
+  "ended": 1797406914.669773
+}

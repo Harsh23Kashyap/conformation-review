@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://www.cs.stanford.edu/people/ron-dror",
+    "path": "sources/faculty.html",
+    "sha256": "18790e65351b7ba0f286f5d0ac8c8c8b9def365f377abb62eb523e90605c05c9"
+  },
+  {
+    "url": "https://drorlab.stanford.edu/joinus.html",
+    "path": "sources/joinus.html",
+    "sha256": "f2dfcf9df96cb7ff0891c48d6d4632502ebe0e7a5ee48cf942205c77fceba10c"
+  },
+  {
+    "url": "https://drorlab.stanford.edu/publications.html",
+    "path": "sources/publications.html",
+    "sha256": "129dbb6f3582ad84077804c3d9f2c2925c439ba7c9cd9587ae2d79be6fe43cc2"
+  }
+]

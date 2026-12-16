@@ -1,0 +1,78 @@
+{
+  "_id": "673a254a8ad5575306155ac0",
+  "id": "boltz-community/boltz-1",
+  "private": false,
+  "tags": [
+    "biology",
+    "chemistry",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 51,
+  "modelId": "boltz-community/boltz-1",
+  "author": "boltz-community",
+  "sha": "7c1d83b779e4c65ecc37dfdf0c6b2788076f31e1",
+  "lastModified": "2024-11-28T08:02:09.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "tags": [
+      "biology",
+      "chemistry"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "a954334e50434b0eb2378a596508eb784bc3319f",
+      "size": 2048
+    },
+    {
+      "rfilename": "boltz1.ckpt",
+      "blobId": "41c9f7e00868d9c069880807a20c9a6bd0610bf9",
+      "size": 6921224318,
+      "lfs": {
+        "sha256": "82f6ee66aca03664351465848c3daf2a2d4d9333e02d7242575187d9d4616d5e",
+        "size": 6921224318,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "boltz1_conf.ckpt",
+      "blobId": "ed5b963f140bcc64ab7dcfabd0e636e09d0957ec",
+      "size": 3595352714,
+      "lfs": {
+        "sha256": "fea245d912c570ec117b2277c2719f312a6fc109c07b6f6ef741690ee775c2f5",
+        "size": 3595352714,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "ccd.pkl",
+      "blobId": "d8222ac6819350e03f155c90366ccbd392e3768a",
+      "size": 345859128,
+      "lfs": {
+        "sha256": "2d3b2f03a3c5665944adba51e33263511e51b21c9cd05d902f9c4b7c1e58d2f4",
+        "size": 345859128,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "simonduerr/boltz-1",
+    "xavier-robin/boltz-1"
+  ],
+  "createdAt": "2024-11-17T17:18:02.000Z",
+  "usedStorage": 10862436160,
+  "hashAlgorithm": "sha1",
+  "storageVersion": 1
+}

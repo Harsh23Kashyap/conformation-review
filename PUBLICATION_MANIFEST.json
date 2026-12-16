@@ -1,0 +1,11 @@
+{
+  "files": {
+    "index.html": "ca6f9ee833d47010ab351ebbf3259549a549f351e1a864502cb5b01c36ecad04",
+    "app.js": "ae21b945021428a5316be6eb897a1501c910d7fe6b32b99d6564a6fb6f0f5eac",
+    "style.css": "4d54b195ce6e07fa43c365ba318707e292ecb242e61e3b4cad68feed1693c0a7",
+    "data.json": "e20baedf669e8ebf5c6060ec6cf739edfcaa29cc3a5bc5d9875097349e0dd4e9",
+    "FINDINGS.md": "e6d507250d4c4d62507262fe98c82dd8673d791f11ddf74ba47973df49e9f625",
+    "PROTOCOL.md": "c6685cc6ab75d904e9e8612efaf3a49b0f7218a2479967a859c5bcc700f94328",
+    "SCIENTIFIC_SEAL_V2.json": "1ff63e76af12fb51e8e77dc0abfebbe1df78b30dd0a4fa9eb92fe6582776ceac"
+  }
+}

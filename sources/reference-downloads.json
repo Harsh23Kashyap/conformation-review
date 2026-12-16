@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://files.rcsb.org/download/6JQ4.cif",
+    "file": "sources/6JQ4.cif",
+    "bytes": 161342,
+    "sha256": "afd89fd092e2bae158d7e0bba358cc28f5e7c2b31d704ebdad2d67f524228918"
+  },
+  {
+    "url": "https://files.rcsb.org/download/6KML.cif",
+    "file": "sources/6KML.cif",
+    "bytes": 808539,
+    "sha256": "a61478e147dc01595a8ef964af803348b4f569b5d7abaed44821d5b3badb3779"
+  },
+  {
+    "url": "https://files.rcsb.org/download/7UBJ.cif",
+    "file": "sources/7UBJ.cif",
+    "bytes": 585790,
+    "sha256": "54449aef188419d1feb2d7fca64bbeb9968fe4486da6a993433b9b6ff9124f04"
+  },
+  {
+    "url": "https://files.rcsb.org/download/7UBL.cif",
+    "file": "sources/7UBL.cif",
+    "bytes": 628694,
+    "sha256": "a0b0b080355e5344bdb6fa0b01a199f68c11633e47e016665ef51b8d943d5581"
+  },
+  {
+    "url": "https://files.rcsb.org/download/1CLL.cif",
+    "file": "sources/1CLL.cif",
+    "bytes": 192662,
+    "sha256": "a8be375d00d2d5d47ffacae491f775167d1c0488ab8485cabd269410e596d3aa"
+  },
+  {
+    "url": "https://files.rcsb.org/download/5GGM.cif",
+    "file": "sources/5GGM.cif",
+    "bytes": 2127071,
+    "sha256": "8ce9a041aa81d07e43e5214e9adbb52ac8617baff0833dab03715b3db18f8745"
+  }
+]

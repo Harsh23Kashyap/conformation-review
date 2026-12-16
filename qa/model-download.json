@@ -1,0 +1,14 @@
+[
+  {
+    "file": "ccd.pkl",
+    "revision": "7c1d83b779e4c65ecc37dfdf0c6b2788076f31e1",
+    "bytes": 345859128,
+    "sha256": "2d3b2f03a3c5665944adba51e33263511e51b21c9cd05d902f9c4b7c1e58d2f4"
+  },
+  {
+    "file": "boltz1_conf.ckpt",
+    "revision": "7c1d83b779e4c65ecc37dfdf0c6b2788076f31e1",
+    "bytes": 3595352714,
+    "sha256": "fea245d912c570ec117b2277c2719f312a6fc109c07b6f6ef741690ee775c2f5"
+  }
+]

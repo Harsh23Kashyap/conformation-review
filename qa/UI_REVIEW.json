@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "native_browser": "Chrome browser1, tab1133860064",
+  "passed_observations": [
+    "Desktop opening screenshot has source-bounded result, random control and direct review entry",
+    "Primary P03047 replicate1 Inspect selected16eligible: diversity coversboth, confidence doesnot, fixedrandom coversboth; errors0.928/0.418/0.418",
+    "P0DP23 default pool plus relative-pLDDT gate changes candidate list and explicitly removes ESS trace",
+    "Experimental B and candidate-only overlays work; candidate-only has zero reference segments",
+    "Camera range and Rotate view changed displayed angle; changing cohort stops rotation",
+    "Rejected Batch2candidate remains inspectable with confidence and rejected distance labels",
+    "Note persisted across policy change away/back; Clear emptied it",
+    "Export emitted download event, pathnull so contents unverified",
+    "390x844 opening and candidate-grid screenshots; documentwidth390; no page-level horizontal overflow",
+    "Actual saved candidate C-alpha rendering and ESS chart reviewed in desktop screenshots",
+    "Captured console error log empty; temporary viewport reset"
+  ],
+  "manual_gaps": [
+    "No spoken screen-reader audit",
+    "No OS reduced-motion emulation; source fallback reviewed only",
+    "No exhaustive24cohort-by3policy native replay",
+    "No automatic120frame end-stop observation",
+    "No download-content inspection",
+    "No data-load or storage-denial fault injection",
+    "No formal contrast audit or performance score"
+  ],
+  "guidance": "Previously read UI Normal, Humanizer and Clean Slop guidance applied; no full fresh skill audit or standalone Unslop execution claimed."
+}

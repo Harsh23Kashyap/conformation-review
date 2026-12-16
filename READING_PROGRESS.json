@@ -1,0 +1,15 @@
+{
+  "paper": "Unlocking hidden biomolecular conformational landscapes in diffusion models at inference time",
+  "source": "https://papers.nips.cc/paper_files/paper/2025/file/f501955a5d98997ea4cc622089cba7ca-Paper-Conference.pdf",
+  "pages": 21,
+  "pdf_sha256": "ef28d213c861f1f4541f7cab50ae1e154cfa0e0801bbd591486e4f758778f0ee",
+  "coverage": "Main paper text all1228lines to EOF; supplement all2006lines to EOF, whitespace-compacted291\u20132006 to prevent output truncation. Main figures1\u20135 and all supplementary figuresS1\u2013S11 visually inspected on26 rendered pages in7 contact sheets. Dense panels reviewed qualitatively, not digitized.",
+  "read_prefix_characters": 21892,
+  "full_read_complete": true,
+  "study_started": false,
+  "source_implementation_executed": false,
+  "supplement_pages": 23,
+  "supplement_sha256": "9983525d09be48ff6a13b96890e1867b470c6d7e0145a17bd12d3e7d53de3eb4",
+  "upstream_commit": "d0fd34cb2e967e1ec5cd826afe2ad38d9fe33e05",
+  "upstream_license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+    "confidence_score": 0.692977786064148,
+    "ptm": 0.43800172209739685,
+    "iptm": 0.0,
+    "ligand_iptm": 0.0,
+    "protein_iptm": 0.0,
+    "complex_plddt": 0.7567218542098999,
+    "complex_iplddt": 0.0,
+    "complex_pde": 1.1737486124038696,
+    "complex_ipde": 0.0,
+    "chains_ptm": {
+        "0": 0.43800172209739685
+    },
+    "pair_chains_iptm": {
+        "0": {
+            "0": 0.43800172209739685
+        }
+    }
+}

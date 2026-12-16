@@ -1,0 +1,41 @@
+{
+  "selected_by": "three shortest released domain-motion sequences, ties system_id",
+  "source_commit": "d0fd34cb2e967e1ec5cd826afe2ad38d9fe33e05",
+  "external_destination": "https://api.colabfold.com",
+  "transmitted": "public released protein sequences only",
+  "model_inference": false,
+  "started": 1797406350.8924968,
+  "state": "complete",
+  "selected": [
+    {
+      "system_id": "P67701",
+      "length": 138
+    },
+    {
+      "system_id": "P03047",
+      "length": 147
+    },
+    {
+      "system_id": "P0DP23",
+      "length": 148
+    }
+  ],
+  "files": [
+    {
+      "file": "inputs/P67701.a3m",
+      "sha256": "d555af6229787f6e6e2d291367dc2f364f7beac6892121f775936ea05d3c4f65",
+      "bytes": 1678845
+    },
+    {
+      "file": "inputs/P03047.a3m",
+      "sha256": "ead766357fb301d944ad950a22f091df9ff6130d27084d62d5c0526836ce63eb",
+      "bytes": 333866
+    },
+    {
+      "file": "inputs/P0DP23.a3m",
+      "sha256": "b5fe882ba52f7319a534528ae1bcd8b9ed9be73df73e8df7afb93b60245da0a7",
+      "bytes": 4330010
+    }
+  ],
+  "ended": 1797406396.061387
+}

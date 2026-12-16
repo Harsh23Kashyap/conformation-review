@@ -1,0 +1,31 @@
+{
+  "state": "failed",
+  "started": 1797406941.73026,
+  "stages": [
+    {
+      "system": "P67701",
+      "kind": "reference",
+      "seed": 2026121604,
+      "state": "complete",
+      "started": 1797406955.493831,
+      "ended": 1797406978.396415,
+      "seconds": 22.902584075927734,
+      "files": [
+        {
+          "file": "first-results/P67701/reference/boltz_results_P67701/predictions/P67701/P67701_model_0.cif",
+          "sha256": "4d8a1f18ebbd5e0cb8e4e3a6893f5b515d7ecb4ff1a50346fc6efa8749a14db1"
+        }
+      ]
+    },
+    {
+      "system": "P67701",
+      "kind": "default-0",
+      "seed": 2026121610,
+      "state": "running",
+      "started": 1797406978.396916
+    }
+  ],
+  "freeze_sha256": "76177b6c1af8d07cd13b3c308795f2f4035e2f98b14dc80a5ba4bcef376bc6f1",
+  "error": "AssertionError: ('P67701', 'default-0', 4, 16)",
+  "ended": 1797407064.6601112
+}

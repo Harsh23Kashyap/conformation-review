@@ -53,7 +53,7 @@ function render() {
     const button = document.createElement('button');
     button.className = [chosen ? 'chosen' : '', candidate.index === active ? 'current' : '', eligible ? '' : 'rejected'].join(' ');
     button.setAttribute('aria-pressed', String(candidate.index === active));
-    button.setAttribute('aria-label', `${candidate.label}, confidence ${candidate.confidence.toFixed(3)}, ${chosen ? 'shortlisted' : 'not shortlisted'}, ${eligible ? 'eligible' : 'rejected by gate'}`);
+    button.setAttribute('aria-description', `${candidate.label}, confidence ${candidate.confidence.toFixed(3)}, ${chosen ? 'shortlisted' : 'not shortlisted'}, ${eligible ? 'eligible' : 'rejected by gate'}`);
     const label = document.createElement('span'); label.textContent = candidate.label;
     const confidence = document.createElement('small'); confidence.textContent = candidate.confidence.toFixed(3);
     button.append(label, confidence);

@@ -14,3 +14,6 @@
   header, header nav { flex-wrap: wrap; }
   header :is(a, nav) { min-width: 0; overflow-wrap: anywhere; }
 }
+
+.ess-key{font-size:.875rem;color:var(--muted);margin:.4rem 0}
+.ess-steps{display:flex;justify-content:space-between;padding-inline:7% 3%}
